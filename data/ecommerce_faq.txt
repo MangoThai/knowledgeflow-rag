@@ -1,0 +1,363 @@
+# KnowledgeFlow E-Commerce Platform - Frequently Asked Questions
+
+## Platform Overview
+
+**Q: What is KnowledgeFlow?**
+A: KnowledgeFlow is an all-in-one e-commerce platform designed for small to medium-sized businesses. It combines storefront management, inventory tracking, payment processing, and customer relationship management (CRM) into a single unified dashboard. KnowledgeFlow supports both physical products and digital downloads, with built-in marketing tools and analytics.
+
+**Q: What types of businesses is KnowledgeFlow best suited for?**
+A: KnowledgeFlow is optimized for:
+- Retail businesses selling physical products (clothing, electronics, home goods)
+- Digital creators selling eBooks, courses, software, and printables
+- Dropshipping operations with supplier integrations
+- Subscription-based businesses (recurring boxes, memberships)
+- B2B wholesalers requiring bulk pricing and customer-specific catalogs
+
+**Q: Does KnowledgeFlow support multiple languages and currencies?**
+A: Yes. KnowledgeFlow supports 45+ languages including English, Spanish, French, German, Japanese, Chinese, and Arabic. Currency support includes 135+ global currencies with automatic conversion based on customer location. Multi-currency pricing allows merchants to set region-specific prices.
+
+**Q: Is there a transaction fee beyond payment processing?**
+A: KnowledgeFlow does not charge additional transaction fees on any plan. The only fees are standard payment processing rates (see Payment Processing section). This applies to all plans including the Free tier.
+
+---
+
+## Plans & Pricing
+
+**Q: What are the available plans?**
+A: KnowledgeFlow offers four plans:
+- **Free**: $0/month — 50 products, 1 staff account, basic analytics, free SSL certificate
+- **Basic**: $29/month — 1,000 products, 5 staff accounts, abandoned cart recovery, email marketing tools
+- **Professional**: $79/month — 10,000 products, 15 staff accounts, advanced analytics, gift cards, customer segmentation
+- **Enterprise**: Custom pricing — Unlimited products, unlimited staff, dedicated account manager, custom API limits, SLA guarantees
+
+**Q: Is there an annual discount?**
+A: Yes. Annual billing provides a 25% discount across all paid plans. Basic becomes $261/year (equivalent to $21.75/month), Professional becomes $711/year (equivalent to $59.25/month).
+
+**Q: Can I upgrade or downgrade my plan?**
+A: Upgrades take effect immediately with prorated billing. Downgrades take effect at the next billing cycle. You cannot downgrade below your current product count or staff user count—you must reduce these first.
+
+**Q: Is there a setup fee?**
+A: No. All plans include free self-service setup. Enterprise customers receive free migration assistance for stores with up to 50,000 products. Custom migrations beyond this scope may incur fees starting at $499.
+
+---
+
+## Store Setup & Design
+
+**Q: How do I set up my store?**
+A: The setup process takes 15–30 minutes:
+1. Create an account and select your plan
+2. Choose a theme (50+ free themes, 100+ premium themes starting at $49)
+3. Add products (bulk import via CSV supported)
+4. Configure payment gateways
+5. Set up shipping zones and rates
+6. Connect your custom domain or use a free yourstore.knowledgeflow.com subdomain
+
+**Q: Can I use my own domain?**
+A: Yes. All paid plans allow custom domain connection. Free plan users must use the provided subdomain. SSL certificates are automatically provisioned for all domains at no cost.
+
+**Q: What themes are available?**
+A: KnowledgeFlow offers:
+- **Free themes**: 50+ responsive, mobile-first themes across 12 industries
+- **Premium themes**: 100+ themes from $49–$299, including one-time purchase with lifetime updates
+- **Custom themes**: Starting at $1,500 for fully custom design and development through our partner network
+
+**Q: Is my store mobile-responsive?**
+A: All themes are fully responsive and optimized for mobile devices. The mobile checkout conversion rate averages 3.2%, compared to 2.1% industry standard. KnowledgeFlow also offers a native mobile app for iOS and Android for store management.
+
+---
+
+## Product Management
+
+**Q: How many products can I add?**
+A: Limits vary by plan:
+- Free: 50 products
+- Basic: 1,000 products
+- Professional: 10,000 products
+- Enterprise: Unlimited
+
+Each product can have up to 100 variants (size, color, material, etc.) with individual SKU, price, and inventory tracking.
+
+**Q: What product types are supported?**
+A: KnowledgeFlow supports:
+- Physical products (with inventory tracking, shipping, weight calculations)
+- Digital products (instant download, license key generation, download limits)
+- Services (appointment booking, service durations, staff assignment)
+- Subscriptions (weekly, monthly, annual billing with trial periods)
+- Bundles (product kits with combined pricing)
+
+**Q: How does inventory management work?**
+A: Features include:
+- Real-time inventory tracking across multiple locations
+- Low stock alerts (customizable thresholds)
+- Backorder management
+- Automatic inventory updates across sales channels (marketplaces, POS)
+- Supplier reorder suggestions based on sales velocity
+- Bulk inventory import/export via CSV
+
+**Q: Can I sell digital products with license keys?**
+A: Yes. Digital products support automatic license key generation from uploaded key pools or third-party key providers. Customers receive keys immediately after purchase via email and order confirmation page. Download links expire after 7 days by default (configurable up to 30 days).
+
+---
+
+## Payment Processing
+
+**Q: What payment gateways are supported?**
+A: KnowledgeFlow integrates with 40+ payment gateways including:
+- Stripe (credit cards, Apple Pay, Google Pay, SEPA, iDEAL, Klarna, Afterpay)
+- PayPal (standard, express, pay later)
+- Square (in-person and online)
+- Amazon Pay
+- Shop Pay
+- Authorize.net
+- Braintree
+- Adyen (Enterprise only)
+
+**Q: What are the payment processing fees?**
+A: Fees depend on the gateway:
+- **KnowledgeFlow Payments** (Stripe-powered): 2.6% + $0.30 for US merchants; no monthly fee
+- **PayPal Standard**: 3.49% + $0.49
+- **Third-party gateways**: Gateway fees apply; KnowledgeFlow does not add extra fees
+
+International transactions incur an additional 1.5% conversion fee.
+
+**Q: How long does it take to receive payouts?**
+A: Payout timelines:
+- KnowledgeFlow Payments: 2 business days (first payout 7 days for new accounts)
+- PayPal: Instant to PayPal balance, 1–3 days to bank
+- Third-party gateways: Varies by provider (typically 2–7 days)
+
+**Q: Does KnowledgeFlow support Buy Now, Pay Later?**
+A: Yes. Supported BNPL providers include:
+- Klarna (Pay in 4, Pay in 30 days, Financing)
+- Afterpay (Pay in 4 installments)
+- Affirm (Monthly payments)
+- PayPal Pay Later (Pay in 4, Pay Monthly)
+
+Merchants must enable these in their payment gateway settings. BNPL options increase average order value by 15–20% according to internal data.
+
+---
+
+## Shipping & Fulfillment
+
+**Q: How do I set up shipping?**
+A: KnowledgeFlow supports:
+- Flat rate shipping (per order or per item)
+- Weight-based rates
+- Real-time carrier rates (USPS, UPS, FedEx, DHL) with discounted labels
+- Free shipping (with minimum order thresholds)
+- Local pickup
+- International shipping zones with country-specific rates
+
+**Q: Can I print shipping labels?**
+A: Yes. KnowledgeFlow integrates with ShipStation and provides native label printing for USPS, UPS, and FedEx. Label costs are discounted up to 60% compared to retail rates. Labels can be printed individually or in batch.
+
+**Q: What fulfillment integrations are available?**
+A: Supported fulfillment partners:
+- ShipBob (US, UK, EU fulfillment centers)
+- ShipMonk
+- Red Stag Fulfillment
+- Amazon Multi-Channel Fulfillment
+- Custom fulfillment via API (Enterprise only)
+
+**Q: How does dropshipping work?**
+A: KnowledgeFlow integrates with:
+- AliExpress (via DSers app)
+- CJ Dropshipping
+- Spocket (US/EU suppliers)
+- Modalyst (brand-name dropshipping)
+
+Dropshipping orders are automatically forwarded to suppliers. Inventory syncing is available on Professional and Enterprise plans.
+
+---
+
+## Marketing & SEO
+
+**Q: What marketing tools are included?**
+A: Built-in marketing features include:
+- Email marketing (abandoned cart recovery, welcome sequences, post-purchase follow-ups, newsletter campaigns)
+- Discount codes (percentage, fixed amount, free shipping, buy X get Y)
+- Gift cards (physical and digital, with balance tracking)
+- Loyalty programs (points system, VIP tiers, referral rewards)
+- Social media integration (Facebook, Instagram, TikTok shop syncing)
+- Affiliate program management
+
+**Q: How does abandoned cart recovery work?**
+A: Abandoned cart emails are automatically sent after 1 hour, 24 hours, and 72 hours. Recovery rates average 12–18%. SMS recovery is available as an add-on starting at $29/month. All paid plans include abandoned cart recovery; Free plan does not.
+
+**Q: What SEO features are available?**
+A: SEO features include:
+- Automatic sitemap generation
+- Custom meta titles, descriptions, and URLs for all products, collections, and pages
+- Alt text for images
+- Structured data (JSON-LD) for rich snippets
+- 301 redirect management
+- Blog integration for content marketing
+- Google Search Console and Analytics integration
+
+**Q: Can I sell on social media?**
+A: Yes. KnowledgeFlow supports:
+- Facebook Shop & Instagram Shopping (product catalog sync, direct checkout on social)
+- TikTok Shop (product sync, affiliate marketing)
+- Pinterest Tag (conversion tracking)
+- WhatsApp Business integration (order notifications, customer support)
+
+---
+
+## Analytics & Reporting
+
+**Q: What analytics are available?**
+A: Analytics dashboard includes:
+- Real-time sales tracking
+- Customer acquisition reports (channel attribution)
+- Product performance (best sellers, low performers)
+- Inventory analytics (turnover rate, stock velocity)
+- Customer lifetime value (LTV) calculation
+- Cohort analysis
+- Conversion funnel (visits → add to cart → checkout → purchase)
+
+**Q: Can I export reports?**
+A: Yes. All reports can be exported as CSV, Excel, or PDF. Scheduled exports are available on Professional and Enterprise plans (daily, weekly, monthly email delivery).
+
+**Q: Does KnowledgeFlow integrate with Google Analytics?**
+A: Yes. Native integration with Google Analytics 4 (GA4) is available on all plans. Enhanced e-commerce tracking is automatically configured to track product impressions, add to cart, checkout steps, and purchase events.
+
+---
+
+## Customer Management & Support
+
+**Q: What CRM features are included?**
+A: Customer management features:
+- Centralized customer database with order history
+- Customer segmentation (by location, spending, product preferences, purchase frequency)
+- Tagging and notes for customer profiles
+- Customer groups for targeted marketing
+- GDPR consent management (opt-in tracking, data export, right to erasure)
+
+**Q: How do I handle customer support?**
+A: KnowledgeFlow includes:
+- Ticketing system integrated with orders (customers can submit tickets from order history)
+- Live chat widget (available on Professional and Enterprise plans)
+- FAQ and knowledge base builder
+- Email templates for support responses
+- Returns management portal (customers can initiate returns without contacting support)
+
+**Q: What is the return policy configuration?**
+A: Merchants can configure:
+- Return windows (e.g., 30 days from delivery)
+- Return reasons (customizable dropdown)
+- Refund methods (original payment, store credit)
+- Restocking fees (percentage or flat amount)
+- Return shipping responsibility (merchant or customer)
+
+---
+
+## API & Integrations
+
+**Q: Does KnowledgeFlow have an API?**
+A: Yes. KnowledgeFlow provides a RESTful API with full access to products, orders, customers, inventory, and analytics. Rate limits:
+- Free: 100 requests per hour
+- Basic: 1,000 requests per hour
+- Professional: 10,000 requests per hour
+- Enterprise: 50,000 requests per hour + custom rate limit increases
+
+**Q: What third-party integrations are available?**
+A: KnowledgeFlow has 300+ native integrations including:
+- **Marketing**: Klaviyo, Mailchimp, Omnisend, Google Ads, Facebook Ads
+- **Accounting**: QuickBooks, Xero, FreshBooks
+- **Inventory**: SKULabs, Cin7, DEAR Systems
+- **Customer support**: Zendesk, Gorgias, Re:amaze
+- **Reviews**: Yotpo, Okendo, Judge.me
+- **Print on demand**: Printful, Printify, Gooten
+
+**Q: Can I build custom integrations?**
+A: Yes. KnowledgeFlow offers:
+- Webhooks for real-time event notifications
+- API access for custom applications
+- Custom app development through the KnowledgeFlow Partner Program
+- Zapier and Make (formerly Integromat) for no-code integrations
+
+---
+
+## Security & Compliance
+
+**Q: Is KnowledgeFlow PCI compliant?**
+A: Yes. KnowledgeFlow is PCI DSS Level 1 certified. All stores are automatically PCI compliant with no additional configuration required. Card data is never stored on merchant servers—tokenization is handled by the payment gateway.
+
+**Q: How is customer data protected?**
+A: Security measures include:
+- 256-bit SSL encryption for all data in transit
+- AES-256 encryption for data at rest
+- Two-factor authentication (2FA) for staff accounts
+- Automatic backups (daily with 30-day retention)
+- DDoS protection and WAF (web application firewall)
+- SOC 2 Type II certified infrastructure
+
+**Q: Is KnowledgeFlow GDPR compliant?**
+A: Yes. KnowledgeFlow provides:
+- Data Processing Agreement (DPA) for merchants
+- Cookie consent banner (configurable, includes CCPA support)
+- Customer data export and deletion tools
+- Data residency options (US, EU, or Australia data centers on Professional and Enterprise plans)
+
+**Q: What is the uptime guarantee?**
+A: KnowledgeFlow guarantees 99.95% uptime for Basic and Professional plans, and 99.99% for Enterprise. SLA credits apply for outages exceeding guaranteed uptime. Status page available at status.knowledgeflow.com.
+
+---
+
+## Migration & Support
+
+**Q: Can I migrate from another platform?**
+A: Yes. KnowledgeFlow offers:
+- Free migration apps for Shopify, WooCommerce, BigCommerce, Magento, Wix, Squarespace
+- CSV import for products, customers, and orders
+- Professional Services team for complex migrations (Enterprise only or starting at $999 one-time)
+
+**Q: What support options are available?**
+A: Support channels:
+- **Free**: Community forum, email support (response within 48 hours)
+- **Basic**: Email support (24-hour response), chat support (9am–5pm EST)
+- **Professional**: 24/7 chat and email support (2-hour response)
+- **Enterprise**: 24/7 priority phone, chat, and email support (30-minute response), dedicated account manager
+
+**Q: What training resources are available?**
+A: Resources include:
+- Knowledge Base with 500+ articles
+- Video tutorials (KnowledgeFlow Academy)
+- Live webinars (weekly)
+- Developer documentation
+- Community forum with 50,000+ members
+
+---
+
+## Troubleshooting & Common Issues
+
+**Q: Why is my store not loading?**
+A: Common causes:
+- DNS propagation (24–48 hours after domain change)
+- SSL certificate provisioning (can take up to 4 hours)
+- Outage (check status.knowledgeflow.com)
+- Browser cache (clear cache and cookies)
+- Maintenance mode accidentally enabled
+
+**Q: Why are my abandoned cart emails not sending?**
+A: Verify:
+- Customer opted in to marketing emails (consent required)
+- Abandoned cart feature is enabled in settings
+- Sender email is verified
+- Products are not sold out (cart abandonment only triggers for in-stock items)
+- Customer is not a test account (test emails suppressed)
+
+**Q: How do I fix incorrect inventory counts?**
+A: Steps:
+1. Perform a physical inventory count
+2. Export current inventory via CSV
+3. Adjust quantities in the CSV
+4. Import updated CSV (overwrite mode)
+5. If recurring issues, audit order fulfillment process and returns handling
+
+**Q: What should I do if a payment fails?**
+A: Common error codes:
+- `insufficient_funds`: Customer should contact bank or use alternative payment
+- `card_declined`: May indicate expired card, fraud block, or incorrect billing address
+- `fraud_risk`: Stripe Radar flagged transaction; can be manually approved after review
+- `gateway_error`: Temporary processor issue; retry after 10 minutes

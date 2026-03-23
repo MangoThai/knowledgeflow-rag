@@ -1,0 +1,2 @@
+[console_scripts]
+knowledgeflow-rag = knowledgeflow_rag.cli:main

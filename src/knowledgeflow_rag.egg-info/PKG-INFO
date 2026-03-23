@@ -1,0 +1,42 @@
+Metadata-Version: 2.4
+Name: knowledgeflow-rag
+Version: 0.1.0
+Summary: Production-oriented document RAG assistant for SME support and e-commerce use cases.
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi<1.0,>=0.115
+Requires-Dist: uvicorn[standard]<1.0,>=0.30
+Requires-Dist: openai<2.0,>=1.40
+Requires-Dist: chromadb<1.0,>=0.5
+Requires-Dist: pypdf<6.0,>=4.2
+Requires-Dist: python-dotenv<2.0,>=1.0
+Requires-Dist: pydantic<3.0,>=2.8
+Requires-Dist: pydantic-settings<3.0,>=2.4
+Provides-Extra: dev
+Requires-Dist: pytest<9.0,>=8.2; extra == "dev"
+Requires-Dist: ruff<1.0,>=0.5; extra == "dev"
+Requires-Dist: httpx<1.0,>=0.27; extra == "dev"
+
+# knowledgeflow-rag
+
+Assistant RAG documentaire en Python pour PME, orienté support interne, support e-commerce, FAQ produits, procédures internes et help center.
+
+## Stack
+
+- Python 3.12
+- FastAPI
+- OpenAI API
+- ChromaDB
+- pypdf
+- pytest
+- ruff
+
+## Démarrage rapide
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -e ".[dev]"
+cp .env.example .env
+uvicorn src.knowledgeflow_rag.main:app --reload

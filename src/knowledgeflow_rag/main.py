@@ -19,13 +19,13 @@ INDEX_HTML = STATIC_DIR / "index.html"
 
 
 @asynccontextmanager
-@asynccontextmanager
 async def lifespan(app: FastAPI):
     settings = get_app_settings()
     configure_logging(settings.log_level)
     logger.info("Starting %s in %s mode", settings.app_name, settings.app_env)
     yield
     logger.info("Stopping %s", settings.app_name)
+
 
 app = FastAPI(
     title="knowledgeflow-rag",

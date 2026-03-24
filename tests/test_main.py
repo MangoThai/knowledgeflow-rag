@@ -16,4 +16,4 @@ def test_index_page_is_served() -> None:
     response = client.get("/")
 
     assert response.status_code == 200
-    assert "KnowledgeFlow RAG" in response.text
+    assert "KnowledgeFlow — RAG" in response.text  # Notez le tiret long "—"

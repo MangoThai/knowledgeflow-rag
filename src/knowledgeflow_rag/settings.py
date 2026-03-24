@@ -32,7 +32,13 @@ class Settings(BaseSettings):
     chroma_dir: Path = Field(default=Path("./data/chroma"), alias="CHROMA_DIR")
     data_dir: Path = Field(default=Path("./data"), alias="DATA_DIR")
 
+    def ensure_directories(self) -> None:
+        self.data_dir.mkdir(parents=True, exist_ok=True)
+        self.chroma_dir.mkdir(parents=True, exist_ok=True)
+
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
-    return Settings()
+    settings = Settings()
+    settings.ensure_directories()
+    return settings
